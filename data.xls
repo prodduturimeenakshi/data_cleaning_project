@@ -1,0 +1,15 @@
+user_id,name,age,email,is_active,signup_date,city,pincode,order_id,amount,order_date
+101,Meena,21,meena@gmail.com,True,2024-01-12,Hyderabad,500001,A1,2500,12-01-2024
+101,Meena,21,meena@gmail.com,True,2024-01-12,Hyderabad,500001,A2,3000,2024/02/14
+102,Ravi,,ravi#mail.com,yes,01/02/2024,Vizag,530001,B1,Rs.2000,March 5 2024
+102,Ravi,,ravi#mail.com,yes,01/02/2024,Vizag,530001,B2,-,
+103,Anil,23,,False,2024/03/15,,500002,,,
+104,Sita,22,sita@gmail.com,True,2024-04-01,Hyderabad,,C1,2800,2024.04.01
+105,,24,pooja@gmail.com,True,,Warangal,500003,D1,3100,2024-05-10
+105,,24,pooja@gmail.com,True,,Warangal,500003,D2,three thousand,10-05-2024
+106,Kiran,twenty five,kiran@gmail,False,2024-06-15,Hyderabad,invalid,E1,2700,2024-06-20
+107,Rahul,26,rahul@gmail.com,true,2024-07-01,Vizag,530002,,,
+108,Divya,23,divya@gmail.com,True,2024-08-10,Hyderabad,500003,F1,3500,2024-08-12
+108,Divya,23,divya@gmail.com,True,2024-08-10,Hyderabad,500003,F2,1500,2024-08-15
+109,Arjun,27,arjun@gmail.com,true,2024-09-05,Warangal,500004,G1,,2024-09-07
+110,Sneha,22,sneha@gmail.com,True,2024-10-01,Hyderabad,500005,H1,4000,2024-10-05
